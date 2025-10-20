@@ -84,8 +84,8 @@ class Tentacle {
 		for (let i = 0; i < this.length; i++) {
 			const segment = this.segments[i];
 			const wave =
-						Math.sin(this.animation + segment.offset) * (12 + localCore.energyBoost * 18) +
-						Math.cos(this.animation * 0.5 + segment.offset) * 8;
+				Math.sin(this.animation + segment.offset) * (12 + localCore.energyBoost * 18) +
+				Math.cos(this.animation * 0.5 + segment.offset) * 8;
 
 			const targetX = prevX + Math.cos(this.angle) * this.segmentLength + wave * 0.25;
 			const targetY = prevY + Math.sin(this.angle) * this.segmentLength + wave * 0.25;
@@ -312,8 +312,8 @@ function drawEnergyBridge() {
 	ctx.stroke();
 
 	for (let layer = 0; layer < 3; layer++) {
-		ctx.strokeStyle = layer === 0 ? '#ffffff' : 
-		(layer === 1 ? '#3498DB' : '#5DADE2');
+		ctx.strokeStyle = layer === 0 ? '#ffffff' :
+			(layer === 1 ? '#3498DB' : '#5DADE2');
 		ctx.lineWidth = 10 - layer * 3;
 		ctx.globalAlpha = 0.7 - layer * 0.2;
 		ctx.shadowBlur = 50 - layer * 15;
@@ -562,7 +562,7 @@ channel.onmessage = (event) => {
 			passEffect.startTime = performance.now();
 			passEffect.direction = 1;
 			localCore.energyBoost = 2;
-			
+
 			spawnParticles(localCore.x, localCore.y, 20);
 		}
 	}
