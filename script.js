@@ -71,7 +71,7 @@ class Tentacle {
 			this.segments.push({
 				x: core.x,
 				y: core.y,
-				offset: i * 0.3 + Math.random() * 0.5 // offsets únicos
+				offset: i * 0.3 + Math.random() * 0.5
 			});
 		}
 	}
