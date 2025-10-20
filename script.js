@@ -62,7 +62,7 @@ class Tentacle {
 		this.core = core;
 		this.angle = angle;
 		this.segments = [];
-		this.length = 30; // más corto y más ágil
+		this.length = 30;
 		this.segmentLength = 10; // más pequeño
 		this.animation = Math.random() * 100;
 		this.gradient = null;
